@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Cloud Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,48 C34.7,48 32,50.7 32,54 C32,57.3 34.7,60 38,60 L70,60 C73.3,60 76,57.3 76,54 C76,50.7 73.3,48 70,48 C70,48 70,48 70,48 C70,40.3 63.7,34 56,34 C49.5,34 44,38.5 42.5,44.5 C42,44.2 41.5,44 41,44 C38.2,44 36,46.2 36,49 C36,49 37,48 38,48z"/>
+    
+    <!-- Upload Arrow -->
+    <path
+        android:fillColor="#5E35B1"
+        android:pathData="M52,65 L56,65 L56,52 L52,52 Z"/>
+    <path
+        android:fillColor="#5E35B1"
+        android:pathData="M54,46 L48,52 L51,52 L54,49 L57,52 L60,52 Z"/>
+    
+    <!-- Photo Icon -->
+    <path
+        android:fillColor="#5E35B1"
+        android:strokeColor="#5E35B1"
+        android:strokeWidth="1.5"
+        android:pathData="M46,68 L62,68 Q64,68 64,70 L64,82 Q64,84 62,84 L46,84 Q44,84 44,82 L44,70 Q44,68 46,68 Z"/>
+    
+    <!-- Photo Mountains -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,80 L50,74 L54,78 L58,74 L64,80 L64,82 Q64,84 62,84 L46,84 Q44,84 44,82 Z"/>
+    
+    <!-- Photo Sun -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,71 A2,2 0 1,1 57,75 A2,2 0 1,1 57,71z"/>
+</vector>

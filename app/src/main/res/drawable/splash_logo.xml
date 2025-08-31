@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Outer Circle Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,10 A90,90 0 1,1 100,190 A90,90 0 1,1 100,10z"/>
+    
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#5E35B1"
+        android:pathData="M100,15 A85,85 0 1,1 100,185 A85,85 0 1,1 100,15z"/>
+    
+    <!-- Cloud -->
+    <path
+        android:name="cloud"
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,90 C63,90 57,96 57,103 C57,110 63,116 70,116 L130,116 C137,116 143,110 143,103 C143,96 137,90 130,90 C130,90 130,90 130,90 C130,76 118,64 104,64 C92,64 82,72 80,83 C79,82.5 78,82 76,82 C71,82 67,86 67,91 C67,91 68,90 70,90z"/>
+    
+    <!-- Upload Arrow -->
+    <group android:name="arrow">
+        <!-- Upload Arrow Stem -->
+        <path
+            android:fillColor="#5E35B1"
+            android:pathData="M94,125 L106,125 L106,100 L94,100 Z"/>
+        
+        <!-- Upload Arrow Head -->
+        <path
+            android:fillColor="#5E35B1"
+            android:pathData="M100,88 L85,103 L92,103 L100,95 L108,103 L115,103 Z"/>
+    </group>
+    
+    <!-- Photo -->
+    <group android:name="photo">
+        <!-- Photo Frame -->
+        <path
+            android:fillColor="#5E35B1"
+            android:strokeColor="#5E35B1"
+            android:strokeWidth="3"
+            android:pathData="M80,130 L120,130 Q125,130 125,135 L125,160 Q125,165 120,165 L80,165 Q75,165 75,160 L75,135 Q75,130 80,130 Z"/>
+        
+        <!-- Photo Mountains -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M75,155 L87,143 L95,151 L103,143 L125,155 L125,160 Q125,165 120,165 L80,165 Q75,165 75,160 Z"/>
+        
+        <!-- Photo Sun -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M110,135 A5,5 0 1,1 110,145 A5,5 0 1,1 110,135z"/>
+    </group>
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_logo">
+    
+    <!-- Animate the cloud to fade in and scale up -->
+    <target
+        android:name="cloud"
+        android:animation="@animator/cloud_fade_scale" />
+    
+    <!-- Animate the upload arrow to slide up -->
+    <target
+        android:name="arrow"
+        android:animation="@animator/arrow_slide_up" />
+    
+    <!-- Animate the photo frame to rotate slightly -->
+    <target
+        android:name="photo"
+        android:animation="@animator/photo_rotate" />
+</animated-vector>

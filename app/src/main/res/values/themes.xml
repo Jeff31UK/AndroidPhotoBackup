@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#5E35B1</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo_animated</item>
+        <item name="windowSplashScreenIconBackgroundColor">#5E35B1</item>
+        <item name="windowSplashScreenAnimationDuration">1500</item>
+        <item name="postSplashScreenTheme">@style/Theme.App</item>
+    </style>
+    
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
