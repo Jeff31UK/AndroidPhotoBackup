@@ -1,10 +1,7 @@
 # 📱 Photo Backup - Android SMB Photo Backup App
 
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" alt="Photo Backup Icon" width="120" height="120">
-</p>
-
-<p align="center">
+  <b>☁️ 📸 ⬆️</b><br>
   <b>Automatically backup your Android photos to Windows/SMB network shares</b>
 </p>
 
