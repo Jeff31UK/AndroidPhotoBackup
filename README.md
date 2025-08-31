@@ -1,7 +1,7 @@
 # 📱 Photo Backup - Android SMB Photo Backup App
 
 <p align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Photo Backup Icon" width="120" height="120">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" alt="Photo Backup Icon" width="120" height="120">
 </p>
 
 <p align="center">
@@ -67,8 +67,8 @@
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/photo-backup.git
-cd photo-backup
+git clone https://github.com/Jeff31UK/AndroidPhotoBackup.git
+cd AndroidPhotoBackup
 ```
 
 2. **Open in Android Studio**
@@ -201,8 +201,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For issues, questions, or suggestions:
-- Open an [Issue](https://github.com/yourusername/photo-backup/issues)
-- Check [Discussions](https://github.com/yourusername/photo-backup/discussions)
+- Open an [Issue](https://github.com/Jeff31UK/AndroidPhotoBackup/issues)
+- Check [Discussions](https://github.com/Jeff31UK/AndroidPhotoBackup/discussions)
 
 ## 🚦 Status
 
